@@ -1,0 +1,192 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: palevioletred;
+}
+
+.menu-bar{
+    margin: 15px;
+    font-size: 25px;
+}
+.logo{
+    margin: 15px;
+    margin-left: 100px;
+}
+.right-side {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-right: 20px;
+    margin-top: -10px;
+}
+
+.search-box input {
+    background-color: palevioletred;
+    border: none;
+    border-bottom: 1px solid black;
+    width: 80px;
+    font-size: 14px;
+    padding: 5px 2px;
+    transition: 0.3s;
+}
+.search-box input::placeholder {
+    color: black;
+
+}
+.search-box input:focus{
+    border-bottom: 2px solid red;
+}
+.search-box i{
+    font-size: 15px;
+}
+.icon {
+    position: relative;
+    cursor: pointer;
+    font-size: 20px;
+}
+.icon span{
+    position: absolute;
+    top: -6px;
+    right: -9px;
+    font-size: 12px;
+    padding: 2px 6px;
+}
+
+/* images */
+
+.imageContainer{
+    position: relative;
+    overflow: hidden;
+}
+.coverImage>img{
+    height:100vh;
+    width: 100%;
+    display: block;
+}
+.scrollImages{
+    left: 100px;
+    animation:slide 3000ms linear infinite;
+    position: absolute;
+    z-index: 1;
+    top: 10px;
+}
+
+.scrollImages>img{
+    border: 5px black solid;
+    display: block;
+    width: 300px;
+    height: 170px;
+    object-fit:cover;
+}
+@keyframes slide{
+    from{
+        transform: translateY(150px);
+    }
+    to{
+        transform: translateY(-710px);
+    }
+}
+
+#border1{
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+#border2{
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+.imageContent{
+    position: absolute;
+    top: 25%;
+    right: 100px;
+    z-index: 2;
+    text-align: right;
+}
+.imageContent>h4{
+    text-align: center;
+}
+
+.typing{
+    overflow: hidden;
+    white-space: nowrap;
+    width: 0;
+    animation: typing 4s steps(35,end) forwards;
+}
+
+@keyframes typing{
+from{
+width:0;
+}
+to{
+width:100%;
+}
+}
+
+
+.section-title{
+font-size:40px;
+font-weight:bold;
+text-align:center;
+margin-bottom:50px;
+}
+
+/* Cards */
+
+.product-card{
+    border: none;
+    transition:.5s;
+    cursor:pointer;
+    position:relative;
+}
+
+.product-card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.img2{
+    position:absolute;
+    top:0;
+    left:0;
+    opacity:0;
+}
+
+.product-card:hover .img1{
+    opacity:0;
+}
+
+.product-card:hover .img2{
+    opacity:1;
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+
+.testimonial{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+transition:.5s;
+}
+
+.testimonial:hover{
+transform:translateY(-10px);
+}
+
+footer{
+background:black;
+color:white;
+padding:40px;
+text-align:center;
+}
